@@ -83,3 +83,35 @@
       - { pref_true: [mail.inappnotifications.hasThundermailAccount] }
       - { displayed_notifications: [Thundermail-Release-A1] }
     percent_chance: 10
+
+- id: Thundermail-ESR-A
+  start_at: 2026-12-02T20:00:00.000Z
+  end_at: 2027-03-01T00:00:00.000Z
+  title: "A new email service from Thunderbird is coming."
+  severity: 3
+  type: blog
+  description: "Thundermail is in beta now, and Thunderbird users are first in line. Join the waitlist to get your invitation."
+  CTA: "Sign Up to the Waitlist"
+  URL: https://explore.thunderbird.net/desktop-thundermail-waitlist-esr-1946
+  targeting:
+    include:
+      - { channels: [esr], locales: [en-US, en-CA, en-GB] }
+    exclude:
+      - { displayed_notifications: [Thundermail-ESR-B] }
+    percent_chance: 5
+
+- id: Thundermail-ESR-B
+  start_at: 2026-12-02T20:00:00.000Z
+  end_at: 2027-03-01T00:00:00.000Z
+  title: "A new email service from Thunderbird is coming."
+  severity: 3
+  type: blog
+  description: "You already manage your email with Thunderbird. Now get your email account from us too. Thundermail is in beta. Get your invite for a thundermail.com or tb.pro address."
+  CTA: "Sign Up to the Waitlist"
+  URL: https://explore.thunderbird.net/desktop-thundermail-waitlist-esr-2056
+  targeting:
+    include:
+      - { channels: [esr], locales: [en-US, en-CA, en-GB] }
+    exclude:
+      - { displayed_notifications: [Thundermail-ESR-A] }
+    percent_chance: 5
