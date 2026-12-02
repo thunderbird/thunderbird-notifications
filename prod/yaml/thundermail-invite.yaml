@@ -85,7 +85,7 @@
     percent_chance: 10
 
 - id: Thundermail-ESR-A
-  start_at: 2026-12-02T20:00:00.000Z
+  start_at: 2026-12-02T00:00:00.000Z
   end_at: 2027-03-01T00:00:00.000Z
   title: "A new email service from Thunderbird is coming."
   severity: 3
@@ -98,10 +98,10 @@
       - { channels: [esr], locales: [en-US, en-CA, en-GB] }
     exclude:
       - { displayed_notifications: [Thundermail-ESR-B] }
-    percent_chance: 5
+    percent_chance: 10
 
 - id: Thundermail-ESR-B
-  start_at: 2026-12-02T20:00:00.000Z
+  start_at: 2026-12-02T00:00:00.000Z
   end_at: 2027-03-01T00:00:00.000Z
   title: "A new email service from Thunderbird is coming."
   severity: 3
@@ -114,4 +114,4 @@
       - { channels: [esr], locales: [en-US, en-CA, en-GB] }
     exclude:
       - { displayed_notifications: [Thundermail-ESR-A] }
-    percent_chance: 5
+    percent_chance: 10
