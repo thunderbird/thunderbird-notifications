@@ -98,7 +98,7 @@
       - { channels: [esr], locales: [en-US, en-CA, en-GB] }
     exclude:
       - { displayed_notifications: [Thundermail-ESR-B] }
-    percent_chance: 10
+    percent_chance: 100
 
 - id: Thundermail-ESR-B
   start_at: 2026-11-30T00:00:00.000Z
