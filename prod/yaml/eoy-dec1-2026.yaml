@@ -1,0 +1,44 @@
+- id: EOY-Dec1-2026-A
+  start_at: 2026-12-08T00:00:00.000Z
+  end_at: 2026-12-15T00:00:00.000Z
+  title: "EOY-Dec1-2026-A"
+  severity: 3
+  type: donation_tab
+  URL: https://updates.thunderbird.net/thunderbird/153.0/dec26-1a/?utm_campaign=dec26-1_appeal&utm_source=desktop&utm_medium=in_app&utm_content=cta_a
+  targeting:
+    include:
+      - { }
+    exclude:
+      - { displayed_notifications: [EOY-Dec1-2026-B] }
+      - { displayed_notifications: [EOY-Dec1-2026-C] }
+    percent_chance: 3
+
+- id: EOY-Dec1-2026-B
+  start_at: 2026-12-08T00:00:00.000Z
+  end_at: 2026-12-15T00:00:00.000Z
+  title: "EOY-Dec1-2026-B"
+  severity: 3
+  type: donation_tab
+  URL: https://updates.thunderbird.net/thunderbird/153.0/dec26-1b/?utm_campaign=dec26-1_appeal&utm_source=desktop&utm_medium=in_app&utm_content=cta_b
+  targeting:
+    include:
+      - { }
+    exclude:
+      - { displayed_notifications: [EOY-Dec1-2026-A] }
+      - { displayed_notifications: [EOY-Dec1-2026-C] }
+    percent_chance: 3
+
+- id: EOY-Dec1-2026-C
+  start_at: 2026-12-08T00:00:00.000Z
+  end_at: 2026-12-15T00:00:00.000Z
+  title: "EOY-Dec1-2026-C"
+  severity: 3
+  type: donation_tab
+  URL: https://updates.thunderbird.net/thunderbird/153.0/dec26-1c/?utm_campaign=dec26-1_appeal&utm_source=desktop&utm_medium=in_app&utm_content=cta_c
+  targeting:
+    include:
+      - { }
+    exclude:
+      - { displayed_notifications: [EOY-Dec1-2026-A] }
+      - { displayed_notifications: [EOY-Dec1-2026-B] }
+    percent_chance: 3
