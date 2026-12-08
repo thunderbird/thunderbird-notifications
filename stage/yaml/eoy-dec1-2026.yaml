@@ -11,7 +11,7 @@
     exclude:
       - { displayed_notifications: [EOY-Dec1-2026-B] }
       - { displayed_notifications: [EOY-Dec1-2026-C] }
-    percent_chance: 3
+    percent_chance: 13
 
 - id: EOY-Dec1-2026-B
   start_at: 2026-12-04T00:00:00.000Z
@@ -26,7 +26,7 @@
     exclude:
       - { displayed_notifications: [EOY-Dec1-2026-A] }
       - { displayed_notifications: [EOY-Dec1-2026-C] }
-    percent_chance: 3
+    percent_chance: 0
 
 - id: EOY-Dec1-2026-C
   start_at: 2026-12-04T00:00:00.000Z
@@ -41,4 +41,4 @@
     exclude:
       - { displayed_notifications: [EOY-Dec1-2026-A] }
       - { displayed_notifications: [EOY-Dec1-2026-B] }
-    percent_chance: 3
+    percent_chance: 13
