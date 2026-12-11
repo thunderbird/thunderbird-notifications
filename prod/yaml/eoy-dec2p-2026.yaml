@@ -1,0 +1,111 @@
+- id: Dec26Donation2-en
+  start_at: 2026-12-28T00:00:00.000Z
+  end_at: 2027-01-01T00:00:00.000Z
+  title: "Help Keep Thunderbird Alive"
+  severity: 3
+  type: donation
+  description: "Thunderbird is fully funded by financial contributions from users like you. No ads, no corporate funding, no strings. If you get value from Thunderbird, please help keep it going."
+  CTA: "Donate"
+  URL: https://updates.thunderbird.net/thunderbird/153.0/dec26-2p/?form=dec26-2p&utm_content=en&utm_source=desktop&utm_medium=pop_up&utm_campaign=dec26-2p_appeal
+  targeting:
+    include:
+      - { locales: [en-US, en-CA, en-GB] }
+    percent_chance: 100
+
+- id: Dec26Donation2-de
+  start_at: 2026-12-28T00:00:00.000Z
+  end_at: 2027-01-01T00:00:00.000Z
+  title: "Helfen Sie mit, Thunderbird am Leben zu erhalten"
+  severity: 3
+  type: donation
+  description: "Thunderbird finanziert sich ausschließlich durch die Beiträge von Nutzern wie Ihnen. Keine Werbung, keine Finanzierung durch Unternehmen, keine Bedingungen. Wenn Thunderbird für Sie wertvoll ist, helfen Sie bitte mit, ihn am Laufen zu halten."
+  CTA: "Spenden"
+  URL: https://updates.thunderbird.net/thunderbird/153.0/dec26-2p/?form=dec26-2p&utm_content=de&utm_source=desktop&utm_medium=pop_up&utm_campaign=dec26-2p_appeal
+  targeting:
+    include:
+      - { locales: [de] }
+    percent_chance: 100
+
+- id: Dec26Donation2-fr
+  start_at: 2026-12-28T00:00:00.000Z
+  end_at: 2027-01-01T00:00:00.000Z
+  title: "Aidez à garder Thunderbird en vie"
+  severity: 3
+  type: donation
+  description: "Thunderbird est entièrement financé par les contributions financières d’utilisateurs et d’utilisatrices comme vous. Aucune publicité, aucun financement d’entreprise, aucune contrainte. Si Thunderbird vous est utile, aidez-nous à lui permettre de continuer d’exister."
+  CTA: "Faire un don"
+  URL: https://updates.thunderbird.net/thunderbird/153.0/dec26-2p/?form=dec26-2p&utm_content=fr&utm_source=desktop&utm_medium=pop_up&utm_campaign=dec26-2p_appeal
+  targeting:
+    include:
+      - { locales: [fr] }
+    percent_chance: 100
+
+- id: Dec26Donation2-it
+  start_at: 2026-12-28T00:00:00.000Z
+  end_at: 2027-01-01T00:00:00.000Z
+  title: "Aiutaci a mantenere in vita Thunderbird"
+  severity: 3
+  type: donation
+  description: "Thunderbird è sostenuto interamente dalle donazioni di utenti come te. Nessuna pubblicità, nessun finanziamento da altre aziende, nessun vincolo. Se trai beneficio dall’uso di Thunderbird, aiutaci a mantenerlo attivo."
+  CTA: "Fai una donazione"
+  URL: https://updates.thunderbird.net/thunderbird/153.0/dec26-2p/?form=dec26-2p&utm_content=it&utm_source=desktop&utm_medium=pop_up&utm_campaign=dec26-2p_appeal
+  targeting:
+    include:
+      - { locales: [it] }
+    percent_chance: 100
+
+- id: Dec26Donation2-ja
+  start_at: 2026-12-28T00:00:00.000Z
+  end_at: 2027-01-01T00:00:00.000Z
+  title: "Thunderbird の存続にご協力ください"
+  severity: 3
+  type: donation
+  description: "Thunderbird は、皆さまからのご寄付だけで成り立っています。広告も、企業からの資金提供も、しがらみもありません。価値を感じていただけましたら、存続のためにぜひご支援ください。"
+  CTA: "寄付"
+  URL: https://updates.thunderbird.net/thunderbird/153.0/dec26-2p/?form=dec26-2p&utm_content=ja&utm_source=desktop&utm_medium=pop_up&utm_campaign=dec26-2p_appeal
+  targeting:
+    include:
+      - { locales: [ja, ja-JP-mac] }
+    percent_chance: 100
+
+- id: Dec26Donation2-pl
+  start_at: 2026-12-28T00:00:00.000Z
+  end_at: 2027-01-01T00:00:00.000Z
+  title: "Pomóż Thunderbirdowi przetrwać"
+  severity: 3
+  type: donation
+  description: "Thunderbird jest w całości utrzymywany z darowizn użytkowników takich jak Ty. Bez reklam, bez finansowania korporacyjnego, bez zobowiązań. Jeśli Thunderbird ma dla Ciebie wartość, pomóż nam go utrzymać."
+  CTA: "Przekaż datek"
+  URL: https://updates.thunderbird.net/thunderbird/153.0/dec26-2p/?form=dec26-2p&utm_content=pl&utm_source=desktop&utm_medium=pop_up&utm_campaign=dec26-2p_appeal
+  targeting:
+    include:
+      - { locales: [pl] }
+    percent_chance: 100
+
+- id: Dec26Donation2-pt_BR
+  start_at: 2026-12-28T00:00:00.000Z
+  end_at: 2027-01-01T00:00:00.000Z
+  title: "Ajude a manter o Thunderbird vivo"
+  severity: 3
+  type: donation
+  description: "O Thunderbird é totalmente financiado pelas contribuições financeiras de usuários como você. Sem anúncios, sem apoio corporativo, sem amarras. Se você se beneficia do Thunderbird, ajude a mantê-lo funcionando."
+  CTA: "Faça uma doação"
+  URL: https://updates.thunderbird.net/thunderbird/153.0/dec26-2p/?form=dec26-2p&utm_content=pt-BR&utm_source=desktop&utm_medium=pop_up&utm_campaign=dec26-2p_appeal
+  targeting:
+    include:
+      - { locales: [pt-BR] }
+    percent_chance: 100
+
+- id: Dec26Donation2-es
+  start_at: 2026-12-28T00:00:00.000Z
+  end_at: 2027-01-01T00:00:00.000Z
+  title: "Ayuda a mantener vivo Thunderbird"
+  severity: 3
+  type: donation
+  description: "Thunderbird se financia exclusivamente gracias a las contribuciones económicas de usuarios como tú. Sin publicidad, sin fondos corporativos, sin condiciones. Si Thunderbird te resulta útil, ayúdanos a mantenerlo funcionando."
+  CTA: "Donar"
+  URL: https://updates.thunderbird.net/thunderbird/153.0/dec26-2p/?form=dec26-2p&utm_content=es&utm_source=desktop&utm_medium=pop_up&utm_campaign=dec26-2p_appeal
+  targeting:
+    include:
+      - { locales: [es-AR, es-ES, es-MX] }
+    percent_chance: 100
