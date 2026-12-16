@@ -11,7 +11,7 @@
     exclude:
       - { displayed_notifications: [EOY-Dec2-2026-B] }
       - { displayed_notifications: [EOY-Dec2-2026-C] }
-    percent_chance: 3
+    percent_chance: 100
 
 - id: EOY-Dec2-2026-B
   start_at: 2026-12-15T00:00:00.000Z
